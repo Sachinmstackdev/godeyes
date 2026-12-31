@@ -1,0 +1,7 @@
+/gods-eye-view
+/start.cmd
+/.upstream-git
+node_modules
+/dist
+.env
+.env.*
