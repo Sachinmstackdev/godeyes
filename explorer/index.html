@@ -152,6 +152,7 @@ function render() {
 
 async function status() {
   if (!LOCAL) {
+    $('keys').textContent = "To add keys in God's Eye View, use POWER UP in its bottom-right corner. WorldView's keys are set by whoever runs this site.";
     $('status').replaceChildren(
       el('span', { className: 'up', textContent: 'WorldView is online' }),
       el('span', {}, "God's Eye View runs on your computer. ",
